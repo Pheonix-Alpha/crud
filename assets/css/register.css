@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body, html {
+    height: 100%;
+}
+
+/* ===========================
+   Main Wrapper
+=========================== */
+.register-wrapper {
+    width: 100%;
+    height: 100vh;
+    background: url('../../images/register.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 60px;
+    transition: 0.3s ease-in-out;
+}
+
+/* ===========================
+   Transparent Form Box
+=========================== */
+.register-form {
+    width: 380px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 35px 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+    color: white;
+}
+
+.register-form h2 {
+    font-family: "Bigilla", serif;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.register-form p {
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+/* Inputs */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Submit Button */
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    opacity: 0.7;
+}
+
+/* Login link */
+.login-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-link a {
+    color: yellow;
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   RESPONSIVE BREAKPOINTS
+========================================== */
+
+/* ============ Tablet (992px and below) ============ */
+@media (max-width: 992px) {
+    .register-wrapper {
+        justify-content: center;
+        padding-left: 0;
+        background-position: right center;
+    }
+
+    .register-form {
+        width: 60%;
+         max-width: 400px;
+    }
+
+    .register-form h2 {
+        font-size: 32px;
+    }
+}
+
+/* ============ Mobile (768px and below) ============ */
+@media (max-width: 768px) {
+
+    /* Hide background image on small screens */
+    .register-wrapper {
+        background: #111;  /* solid dark background */
+        justify-content: center;
+        padding: 20px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .register-form {
+        width: 100%;
+        max-width: 380px;
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .register-form h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .register-form p {
+        text-align: center;
+    }
+}
+
+/* ============ Very Small Phones (480px and below) ============ */
+@media (max-width: 480px) {
+
+    .register-form {
+        padding: 25px 20px;
+    }
+
+    .register-form h2 {
+        font-size: 24px;
+    }
+
+    .register-form input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .register-btn {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
